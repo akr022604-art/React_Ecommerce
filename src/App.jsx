@@ -4,7 +4,7 @@ import Navbar from './Product_Cart/Component/Navbar/Navbar'
 import Product from './Product_Cart/Pages/Product/Product'
 import Cart from './Product_Cart/Pages/Cart/Cart'
 import axios from 'axios'
-import Wishlist from './Product_Cart/Pages/Cart/Wishlist/Wishlist'
+import Wishlist from './Product_Cart/Pages/Wishlist/Wishlist'
 const App = () => {
   const[data,setdata]=useState([])
   let task=async()=>{

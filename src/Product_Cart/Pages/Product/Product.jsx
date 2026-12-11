@@ -1,6 +1,6 @@
 import React from 'react'
 import Card from '../../Component/Cards/Card'
-import Wishlist from '../Cart/Wishlist/Wishlist'
+import Wishlist from '../Wishlist/Wishlist'
 const Product = ({data,atc,awl}) => {
   return (
     <div>

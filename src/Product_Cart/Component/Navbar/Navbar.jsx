@@ -2,7 +2,7 @@ import React from 'react'
 import "./Navbar.css"
 import Product from '../../Pages/Product/Product'
 import Cart from '../../Pages/Cart/Cart'
-import Wishlist from '../../Pages/Cart/Wishlist/Wishlist'
+import Wishlist from '../../Pages/Wishlist/Wishlist'
 import { Link } from 'react-router-dom'
 const Navbar = ({length}) => {
   return (
